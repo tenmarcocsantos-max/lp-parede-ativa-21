@@ -1,10 +1,200 @@
-<!doctype html>
+<!-- =====================================================================
+  PAREDE ATIVA 21 — PÁGINA DE OBRIGADO (/obrigado/)
+  Página de obrigado PRÓPRIA do front "Parede Ativa 21" (Kiwify).
+  É ela que permite ao upsell de 1 clique (Parede Ativa 60) ser exibido
+  ao comprador logo após a compra do front.
+
+  >>> PONTO DE FIAÇÃO DO UPSELL DA KIWIFY <<<
+  O snippet/script de upsell fornecido pela Kiwify ao ativar o funil
+  deve ser inserido EXATAMENTE AQUI, no topo do <body> (ou onde o painel
+  da Kiwify indicar), substituindo este comentário pelo código oficial.
+  NÃO inserir nenhum outro script de terceiros neste ponto.
+  ===================================================================== -->
+<!DOCTYPE html>
 <html lang="pt-BR">
-<head><meta charset="utf-8"><title>Obrigado</title></head>
-<body></body>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Compra confirmada — Parede Ativa 21 | Seu próximo passo: Parede Ativa 60</title>
+<meta name="description" content="Sua compra do Parede Ativa 21 foi confirmada. Veja como acessar a área de membros e conheça o Parede Ativa 60, a continuação do programa até o Dia 60.">
+<!-- Meta Pixel — PageView APENAS nesta página.
+     NUNCA disparar Purchase nem InitiateCheckout aqui: a compra oficial
+     é registrada pela Kiwify; duplicar corromperia as métricas. -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2202247643705698');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2202247643705698&ev=PageView&noscript=1"/></noscript>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{--teal:#0E3A3B;--teal2:#159A8C;--coral:#EE6C4D;--verde:#27AE60;--rosa:#FFD9C7;--cinza:#5C6660;--fundo:#F3F8F6}
+  body{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:#20302C;background:#fff;line-height:1.55}
+  .wrap{max-width:860px;margin:0 auto;padding:0 20px}
+  section{padding:44px 0}
+  h1{font-size:2.05rem;line-height:1.18;color:#fff}
+  h1 span{color:var(--rosa)}
+  h2{font-size:1.55rem;color:var(--teal);text-align:center;margin-bottom:12px}
+  .sub{text-align:center;color:var(--cinza);max-width:680px;margin:0 auto 28px}
+  /* TOPO — CONFIRMAÇÃO */
+  .topo{background:linear-gradient(160deg,var(--teal) 0%,#11504C 60%,var(--teal2) 130%);color:#fff;padding:46px 0 42px;text-align:center}
+  .topo .check{width:74px;height:74px;border-radius:50%;background:var(--verde);color:#fff;font-size:2.1rem;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+  .topo p.lead{font-size:1.06rem;color:#D9EFEA;margin:14px auto 0;max-width:620px}
+  .apresentador{display:flex;align-items:center;justify-content:center;gap:12px;margin:24px auto 0;flex-wrap:wrap}
+  .apresentador img{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:top;border:2px solid var(--rosa);box-shadow:0 4px 14px rgba(0,0,0,.35)}
+  .apresentador .quem{text-align:left;line-height:1.3}
+  .apresentador .quem strong{display:block;color:#fff;font-size:1rem}
+  .apresentador .quem span{color:#CDE8E2;font-size:.85rem}
+  /* COMO ACESSAR — 3 PASSOS */
+  .recebe{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0 6px}
+  .recebe .passo{background:var(--fundo);border-radius:12px;padding:18px 14px;text-align:center}
+  .recebe .num{width:34px;height:34px;border-radius:50%;background:var(--teal2);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 8px}
+  .recebe .passo strong{color:var(--teal);display:block;font-size:.95rem;margin-bottom:4px}
+  .recebe .passo p{color:var(--cinza);font-size:.86rem}
+  @media(max-width:700px){.recebe{grid-template-columns:1fr}}
+  /* OFERTA DO PRÓXIMO PASSO */
+  .oferta{background:linear-gradient(180deg,#fff,var(--fundo))}
+  .oferta-box{max-width:640px;margin:0 auto;background:#fff;border:2px solid var(--teal2);border-radius:18px;padding:34px;box-shadow:0 16px 40px rgba(14,58,59,.12)}
+  .selo-proximo{display:inline-block;background:var(--coral);color:#fff;font-weight:700;font-size:.8rem;padding:5px 14px;border-radius:20px;margin-bottom:14px}
+  .pilha{margin:18px 0 6px}
+  .pilha-item{display:flex;gap:14px;align-items:center;padding:12px 0;border-bottom:1px dashed #DCE9E4}
+  .pilha-item img{width:64px;height:64px;object-fit:cover;border-radius:10px;border:1px solid #DCE9E4;flex:none}
+  .pilha-item .txt{flex:1;text-align:left}
+  .pilha-item .txt strong{color:var(--teal);display:block;font-size:.98rem}
+  .pilha-item .txt small{color:var(--cinza)}
+  .pilha-item .val{text-align:right;flex:none}
+  .pilha-item .val .incl{color:var(--verde);font-weight:700;font-size:.85rem;display:block}
+  .oferta-box ul{list-style:none;margin:16px 0}
+  .oferta-box ul li{padding:7px 0 7px 30px;position:relative;border-bottom:1px dashed #DCE9E4}
+  .oferta-box ul li::before{content:"✓";position:absolute;left:0;color:var(--verde);font-weight:700}
+  .oferta-box ul li small{color:var(--cinza)}
+  .preco{text-align:center;margin:20px 0 6px}
+  .preco .por{font-size:2.5rem;font-weight:800;color:var(--teal)}
+  .preco .detalhe{color:var(--cinza);font-size:.92rem}
+  .garantia-box{background:#EAF5EE;border:1px solid var(--verde);border-radius:12px;padding:16px 18px;text-align:center;margin:22px 0}
+  .garantia-box strong{color:#1E7A46}
+  /* CTA */
+  .cta{display:inline-block;background:var(--coral);color:#fff;font-weight:800;font-size:1.12rem;padding:17px 34px;border-radius:12px;text-decoration:none;box-shadow:0 10px 26px rgba(238,108,77,.4);transition:transform .15s}
+  .cta:hover{transform:translateY(-2px)}
+  .cta-wrap{text-align:center}
+  .cta-note{font-size:.9rem;color:var(--cinza);margin-top:10px}
+  .link-nao{display:inline-block;margin-top:18px;color:var(--cinza);font-size:.95rem;text-decoration:underline}
+  .link-nao:hover{color:var(--teal)}
+  /* APOIO */
+  .apoio{background:var(--fundo)}
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  .card{background:#fff;border-radius:14px;padding:22px;box-shadow:0 4px 16px rgba(14,58,59,.08)}
+  .card h3{color:var(--teal2);margin-bottom:8px;font-size:1.02rem}
+  .card p{color:var(--cinza);font-size:.94rem}
+  .aviso{background:#FFF8F1;border:1px solid #F0C9A8;border-radius:14px;padding:20px 24px;max-width:760px;margin:0 auto}
+  .aviso h3{color:#B34A32;margin-bottom:6px}
+  .aviso p{color:var(--cinza);font-size:.94rem}
+  footer{background:var(--teal);color:#9FC4BD;text-align:center;padding:22px;font-size:.85rem}
+  @media(max-width:700px){.cards{grid-template-columns:1fr}h1{font-size:1.6rem}section{padding:34px 0}}
+</style>
+</head>
+<body>
+<!-- >>> KIWIFY UPSELL SNIPPET: inserir aqui o código oficial de upsell da Kiwify (ver comentário no topo do arquivo). <<< -->
+
+<!-- ============ CONFIRMAÇÃO DA COMPRA ============ -->
+<header class="topo">
+  <div class="wrap">
+    <div class="check">✓</div>
+    <h1>Compra confirmada. <span>Bem-vinda ao Parede Ativa 21!</span></h1>
+    <p class="lead">Seu programa está liberado: 18 vídeos (boas-vindas, 15 aulas e 2 de mobilidade) + o Calendário do Desafio 21 Dias, na área de membros, para você começar hoje — 15 minutos, uma parede livre e o Dia 1 marcado.</p>
+    <div class="apresentador">
+      <img src="../lp-vsl/assets/instrutora.webp" alt="Instrutora do Parede Ativa 21">
+      <div class="quem"><strong>Sua instrutora te espera na Aula 1</strong><span>Ela demonstra e guia cada aula, passo a passo</span></div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ COMO ACESSAR ============ -->
+<section>
+  <div class="wrap">
+    <h2>Como acessar suas aulas agora</h2>
+    <p class="sub">O acesso é enviado pela Kiwify para o e-mail da compra. Leva menos de um minuto:</p>
+    <div class="recebe">
+      <div class="passo"><div class="num">1</div><strong>Abra seu e-mail</strong><p>Procure a mensagem da Kiwify com o assunto do seu acesso ao Parede Ativa 21 (olhe também a caixa de spam/promoções).</p></div>
+      <div class="passo"><div class="num">2</div><strong>Entre na área de membros</strong><p>Clique no link do e-mail e acesse com o e-mail da compra. Suas aulas estão organizadas por semanas, com o calendário em PDF.</p></div>
+      <div class="passo"><div class="num">3</div><strong>Faça a Aula 1 hoje</strong><p>Assista ao vídeo de boas-vindas, abra a Semana 1 e aperte o play: 15 minutos e o Dia 1 está marcado no calendário.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRÓXIMO PASSO — PAREDE ATIVA 60 (UPSELL) ============ -->
+<section class="oferta">
+  <div class="wrap">
+    <h2>E quando o Dia 21 chegar?</h2>
+    <p class="sub">O Plano 21 cria o hábito. Se você quiser continuar sem perder o ritmo — no seu tempo, sem pressão — existe o próximo passo natural do programa:</p>
+    <div class="oferta-box" style="text-align:center">
+      <span class="selo-proximo">CONTINUAÇÃO DO PROGRAMA — DIAS 22 A 60</span>
+      <h3 style="color:var(--teal);font-size:1.3rem">Parede Ativa 60 — o programa completo de 60 dias</h3>
+      <div class="pilha">
+        <div class="pilha-item">
+          <img src="../lp-vsl/assets/aula-frame.jpg" alt="Aula do Parede Ativa 60 em andamento">
+          <div class="txt"><strong>20 aulas novas — Semanas 5 a 8</strong><small>Aprofundar · Carregar · Combinar em fluxo · Consolidar. A progressão continua de onde o Dia 21 parou, com o mesmo formato: 15 minutos, narração-guia e legenda em todas.</small></div>
+          <div class="val"><span class="incl">incluído</span></div>
+        </div>
+        <div class="pilha-item">
+          <img src="../lp-vsl/assets/calendario-1.png" alt="Calendário do programa de 60 dias">
+          <div class="txt"><strong>Calendário de 60 dias</strong><small>O plano completo, dia a dia, até o Dia 60 — incluindo os dias de mobilidade entre as semanas e o encerramento do programa.</small></div>
+          <div class="val"><span class="incl">incluído</span></div>
+        </div>
+      </div>
+      <ul style="text-align:left">
+        <li>Mesma instrutora, mesma parede, mesmo horário: <small>só muda o calendário, que agora vai até o Dia 60</small></li>
+        <li>Acesso imediato e para sempre, <small>na mesma área de membros</small></li>
+        <li>Sem mensalidade: <small>pagamento único, Pix ou cartão de crédito</small></li>
+      </ul>
+      <div class="preco">
+        <div class="por">R$ 47,00</div>
+        <div class="detalhe">pagamento único • Pix ou cartão de crédito • sem mensalidade</div>
+      </div>
+      <div class="garantia-box">
+        🛡️ <strong>Garantia incondicional:</strong> Você tem 7 dias para pedir seu dinheiro de volta, sem perguntas, reembolso integral.
+      </div>
+      <div class="cta-wrap">
+        <a class="cta" href="https://pay.kiwify.com.br/ukZLEMk">QUERO CONTINUAR ATÉ O DIA 60 →</a>
+        <p class="cta-note">Compra segura pela Kiwify • Acesso imediato após a confirmação do pagamento</p>
+        <br>
+        <!-- FIAÇÃO: ao publicar, este link secundário deve levar à área de
+             membros do comprador (a Kiwify redireciona após a recusa do
+             upsell quando o snippet oficial está ativo). -->
+        <a class="link-nao" href="#" id="ir-aulas">Agora não, ir para as minhas aulas</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ APOIO ============ -->
+<section class="apoio">
+  <div class="wrap">
+    <h2>Seu Plano 21 já está completo</h2>
+    <p class="sub">O Parede Ativa 60 é opcional: o programa que você comprou é completo sozinho. A continuação existe para quem chegar ao Dia 21 querendo mais — só isso.</p>
+    <div class="cards">
+      <div class="card"><h3>📅 Dias 1 a 21 — já seus</h3><p>Boas-vindas, 15 aulas em 3 semanas, 2 vídeos de mobilidade e o Calendário do Desafio 21 Dias em PDF, organizados na área de membros.</p></div>
+      <div class="card"><h3>📈 Dias 22 a 60 — a continuação</h3><p>Semana 4 de transição e as Semanas 5 a 8 do Parede Ativa 60: 20 aulas novas e o calendário até o Dia 60, para o hábito virar rotina.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="aviso">
+      <h3>Importante, com honestidade</h3>
+      <p>O Parede Ativa 21 e o Parede Ativa 60 são conteúdos educacionais de exercícios para fazer em casa. Não são tratamento e não substituem o acompanhamento de um profissional de saúde. Consulte um profissional antes de iniciar, especialmente se você tiver alguma lesão ou condição prévia — e, durante as aulas, sentiu dor: pare. O que prometemos é o programa completo, guiado dia a dia — não um resultado corporal específico.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Parede Ativa 21 — programa digital de exercícios em vídeo para fazer em casa. Conteúdo educacional: não substitui o acompanhamento de um profissional de saúde.
+</footer>
+
+</body>
 </html>
-
-
-
-
-
